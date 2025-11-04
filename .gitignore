@@ -1,0 +1,74 @@
+# ========================================
+# GIT IGNORE FIL FOR LUUDI_110 PORTFOLIO
+# ========================================
+
+# Logs
+logs/
+*.log
+contact_log.txt
+
+# OS filer
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor filer
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Temp filer
+tmp/
+temp/
+*.tmp
+
+# Backup filer
+*.bak
+backup/
+*.backup
+
+# PHP
+vendor/
+composer.phar
+composer.lock
+
+# Node (hvis brugt)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Environment filer (hvis brugt)
+.env
+.env.local
+.env.*.local
+
+# Upload filer (hvis implementeret)
+uploads/
+!uploads/.gitkeep
+
+# Cache
+cache/
+*.cache
+
+# Test filer
+tests/
+phpunit.xml
+
+# Build filer (hvis brugt)
+dist/
+build/
+
+# Forskellige
+.htpasswd
+error_log
+php_errors.log
