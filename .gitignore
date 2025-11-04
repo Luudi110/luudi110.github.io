@@ -1,0 +1,22 @@
+# Ignore log files
+contact_log.txt
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore temporary files
+*.tmp
+*.bak
+*.log
+
+# Ignore vendor directory if using composer
+vendor/
+composer.lock
