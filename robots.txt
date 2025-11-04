@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Sitemap: https://luudi110.github.io/sitemap.xml
+
+# Optimize crawl rate
+Crawl-delay: 0
+
+# Block access to admin areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all assets
+Allow: /assets/
+Allow: /css/
+Allow: /js/
